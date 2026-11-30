@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Syed Mohammed weds Alfath Fathima · 27 December 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Pinyon+Script&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0e2822;--bg2:#12332b;--gold:#d8bd8a;--gold-d:#a88c57;--ink:#f1ead9;--mute:#b9c4bb;
+--serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;--script:"Pinyon Script","Snell Roundhand","Brush Script MT",cursive;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--serif);font-size:1.2rem;line-height:1.65;text-align:center}
+a{color:var(--gold)}
+a:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+section{padding:5.5rem 1.4rem;max-width:56rem;margin:0 auto}
+h2{text-wrap:balance;font-family:var(--script);font-weight:400;font-size:clamp(2.4rem,7vw,3.4rem);color:var(--gold);margin:0 0 1.5rem;line-height:1.2}
+p{margin:.4rem auto;max-width:34rem;text-wrap:balance}
+.hero{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;
+background:radial-gradient(ellipse at 50% 38%,#1b4a3e 0%,var(--bg) 68%);max-width:none;position:relative}
+.hero::after{content:"";position:absolute;inset:14px;border:1px solid var(--gold-d);pointer-events:none;opacity:.7}
+.mono{width:min(46vw,190px);height:auto;margin-bottom:1.2rem}
+.bless{font-style:italic;color:var(--mute);margin:0 auto}
+.names{text-wrap:balance;font-family:var(--script);font-size:clamp(3rem,13vw,6.4rem);line-height:1.05;margin:.6rem 0;color:var(--ink);font-weight:400}
+.names small{display:block;font-family:var(--serif);font-style:italic;font-size:1.3rem;color:var(--gold);letter-spacing:.1em;padding-left:.1em;margin:.2rem 0}
+.date{font-size:1.5rem;letter-spacing:.12em;padding-left:.12em;color:var(--gold)}
+.hijri{color:var(--mute);font-style:italic;font-size:1.05rem}
+.cd{display:flex;gap:1.2rem;justify-content:center;margin-top:2rem}
+.cd div{min-width:4.2rem}
+.cd b{display:block;font-size:2.3rem;font-weight:600;color:var(--ink);line-height:1;font-variant-numeric:tabular-nums}
+.cd span{font-size:.95rem;color:var(--mute);font-style:italic}
+.band{background:var(--bg2);max-width:none}
+.band>.in{max-width:56rem;margin:0 auto}
+.host{font-size:1.9rem;font-weight:600;margin:.8rem auto .2rem;max-width:40rem}
+.addr{color:var(--mute);font-style:italic;font-size:1.05rem}
+.invite{font-size:1.35rem;margin:1.6rem auto}
+.who{font-family:var(--script);font-size:clamp(2.2rem,8vw,3.2rem);color:var(--gold);margin:1.4rem 0 .2rem;line-height:1.2}
+.with{font-style:italic;color:var(--mute);margin:1rem auto 0}
+.fam{color:var(--mute);font-size:1.08rem}
+.rule{width:min(60%,18rem);height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);border:0;margin:2.4rem auto}
+.events{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;margin-top:1rem}
+.ev{border:1px solid var(--gold-d);padding:2.2rem 1.4rem;background:linear-gradient(180deg,rgba(216,189,138,.07),transparent)}
+.ev h3{font-family:var(--script);font-weight:400;font-size:2.4rem;color:var(--gold);margin:0 0 .6rem}
+.ev .t{font-size:1.6rem;font-weight:600;margin:.4rem 0}
+.ev .v{font-size:1.25rem;margin:.6rem 0 1rem}
+.ev .v em{display:block;color:var(--mute);font-size:1.05rem}
+.btn{display:inline-block;border:1px solid var(--gold);padding:.55rem 1.4rem;text-decoration:none;color:var(--gold);font-size:1.05rem;transition:background .2s,color .2s}
+.btn:hover{background:var(--gold);color:var(--bg)}
+.share{font-size:1.25rem}
+footer{padding:3.5rem 1.4rem 4rem;color:var(--mute);font-size:1.05rem;border-top:1px solid rgba(216,189,138,.25)}
+footer .mono{width:70px;margin-bottom:.4rem}
+@media(max-width:640px){.events{grid-template-columns:1fr}section{padding:4rem 1.2rem}.cd{gap:.6rem}.cd b{font-size:1.9rem}}
+body.lock{overflow:hidden}
+.open{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;padding:1.5rem}
+.door{position:absolute;top:0;bottom:0;width:50.2%;background:radial-gradient(ellipse at 50% 50%,#1b4a3e 0%,#0a1f1a 80%);transition:transform 1.5s cubic-bezier(.7,0,.2,1)}
+.door.l{left:0;border-right:1px solid var(--gold-d)}
+.door.r{right:0;border-left:1px solid var(--gold-d)}
+.open::before{content:"";position:absolute;inset:14px;border:1px solid var(--gold-d);z-index:3;pointer-events:none;opacity:.7;transition:opacity .4s}
+.box{position:relative;z-index:4;max-width:30rem;transition:opacity .5s}
+.box .bless{font-size:1.2rem}
+.box .sn{font-family:var(--script);font-size:clamp(2.8rem,12vw,4.6rem);line-height:1.1;margin:.8rem 0 .4rem;color:var(--ink)}
+.box .dt{letter-spacing:.14em;padding-left:.14em;color:var(--gold);margin:0 auto 1.8rem}
+button.btn{font-family:var(--serif);background:transparent;cursor:pointer}
+.open.go .l{transform:translateX(-100%)}
+.open.go .r{transform:translateX(100%)}
+.open.go .box,.open.go::before{opacity:0;pointer-events:none}
+@media(prefers-reduced-motion:reduce){.door{transition-duration:.01s}}
+@media(prefers-reduced-motion:no-preference){body.opened .hero>*{animation:rise 1.2s ease both}body.opened .hero>*:nth-child(2){animation-delay:.25s}body.opened .hero>*:nth-child(3){animation-delay:.5s}body.opened .hero>*:nth-child(n+4){animation-delay:.75s}}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+</style>
+</head>
+<body class="lock">
+<div class="open" id="open" role="dialog" aria-label="Wedding invitation">
+<noscript><style>#open{display:none}body.lock{overflow:auto}</style></noscript>
+<div class="door l"></div><div class="door r"></div>
+<div class="box">
+<p class="bless">Assalamu Alaikum</p>
+<div class="sn">Syed &amp; Alfath</div>
+<p class="dt">27 · 12 · 2026</p>
+<button class="btn" id="openBtn" type="button">Open the invitation</button>
+</div>
+</div>
+
+<header class="hero">
+<svg class="mono" viewBox="0 0 200 200" role="img" aria-label="SA monogram in a leaf wreath">
+<g fill="none" stroke="#d8bd8a" stroke-width="1.6" stroke-linecap="round">
+<path d="M150 30 A80 80 0 1 0 178 110"/>
+<path d="M118 20 q18 4 30 18" /><path d="M32 150 q14 20 34 28"/>
+</g>
+<g fill="#d8bd8a">
+<ellipse cx="126" cy="24" rx="5" ry="2.6" transform="rotate(30 126 24)"/><ellipse cx="136" cy="29" rx="5" ry="2.6" transform="rotate(40 136 29)"/><ellipse cx="145" cy="37" rx="5" ry="2.6" transform="rotate(50 145 37)"/>
+<ellipse cx="40" cy="160" rx="5" ry="2.6" transform="rotate(50 40 160)"/><ellipse cx="50" cy="169" rx="5" ry="2.6" transform="rotate(35 50 169)"/><ellipse cx="62" cy="175" rx="5" ry="2.6" transform="rotate(20 62 175)"/>
+</g>
+<text x="88" y="112" font-family="Georgia,serif" font-size="74" fill="#f1ead9" text-anchor="middle">S</text>
+<text x="114" y="142" font-family="Georgia,serif" font-size="74" fill="#d8bd8a" text-anchor="middle">A</text>
+</svg>
+<p class="bless">Insha Allah</p>
+<h1 class="names">Syed Mohammed<small>weds</small>Alfath Fathima</h1>
+<div class="date">SUNDAY · 27 DECEMBER 2026</div>
+<div class="hijri">Hijra 1448 · Rajab 18</div>
+<div class="cd" id="cd" aria-live="off"><div><b id="d">–</b><span>days</span></div><div><b id="h">–</b><span>hours</span></div><div><b id="m">–</b><span>minutes</span></div><div><b id="s">–</b><span>seconds</span></div></div>
+</header>
+
+<section id="invite">
+<p class="bless">Assalamu Alaikum</p>
+<p class="bless">With the blessings of Allah</p>
+<p class="host">Mr. M. Akbar Basha &amp; Mrs. M. Asmabi</p>
+<p class="addr">‘Hafzana’ Manzil, Thekkumury, Kallepully, Palakkad</p>
+<p class="invite">cordially invite your esteemed presence with family on the auspicious occasion of the marriage of our son</p>
+<div class="who">Syed Mohammed. A</div>
+<p class="fam">Grand S/o. Late Meeramoidheen Ravuthar &amp; Late Aishamuth<br>and (Late) Moidutty &amp; Smt. Mehabooba</p>
+<p class="with">with</p>
+<div class="who">Alfath Fathima. G</div>
+<p class="fam">D/o. Mr. Gulmohammed &amp; Mrs. Dhalfiya<br>Rasiya Manzil, Poongode, Thathamangalam, Palakkad</p>
+</section>
+
+<div class="band"><section class="in" id="events">
+<h2>The Celebration</h2>
+<div class="events">
+<article class="ev">
+<h3>Nikkah</h3>
+<div class="t">11:30 AM – 12:30 PM</div>
+<div class="v">Rajeev Gandhi Convention Center<em>Thathamangalam</em></div>
+<a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Rajeev+Gandhi+Convention+Center+Thathamangalam" target="_blank" rel="noopener">Open in Maps</a>
+</article>
+<article class="ev">
+<h3>Reception</h3>
+<div class="t">5:00 PM – 8:00 PM</div>
+<div class="v">Sumangali Kalyanamandapam<em>Yakkara, Palakkad</em></div>
+<a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Sumangali+Kalyanamandapam+Yakkara+Palakkad" target="_blank" rel="noopener">Open in Maps</a>
+</article>
+</div>
+<p style="margin-top:1.6rem;color:var(--mute);font-style:italic">Both events on Sunday, 27 December 2026</p>
+</section></div>
+
+<section id="share">
+<h2>Sharing happiness from</h2>
+<p class="share">Shifanath, Darvesh Shanavas, Hafzana, Noushad Akbarali,<br>Friends &amp; Relatives</p>
+<hr class="rule">
+<p class="fam">For enquiries, call the family</p>
+<a class="btn" href="tel:+917510231907">7510231907</a>
+</section>
+
+<footer>
+<svg class="mono" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="80" fill="none" stroke="#d8bd8a" stroke-width="1.6"/><text x="82" y="112" font-family="Georgia,serif" font-size="74" fill="#f1ead9" text-anchor="middle">S</text><text x="112" y="138" font-family="Georgia,serif" font-size="74" fill="#d8bd8a" text-anchor="middle">A</text></svg>
+<div>Syed Mohammed &amp; Alfath Fathima · 27 December 2026</div>
+</footer>
+
+<script>
+(function(){
+var target=new Date("2026-12-27T11:30:00+05:30").getTime();
+var el={d:document.getElementById("d"),h:document.getElementById("h"),m:document.getElementById("m"),s:document.getElementById("s")};
+function p(n){return n<10?"0"+n:""+n}
+function tick(){
+var t=target-Date.now();
+if(t<=0){document.getElementById("cd").textContent="Alhamdulillah, the day is here";return}
+el.d.textContent=Math.floor(t/864e5);
+el.h.textContent=p(Math.floor(t%864e5/36e5));
+el.m.textContent=p(Math.floor(t%36e5/6e4));
+el.s.textContent=p(Math.floor(t%6e4/1e3));
+}
+tick();setInterval(tick,1000);
+var op=document.getElementById("open"),b=document.getElementById("openBtn");
+b.addEventListener("click",function(){
+op.classList.add("go");
+document.body.classList.remove("lock");
+document.body.classList.add("opened");
+window.scrollTo(0,0);
+setTimeout(function(){op.style.display="none"},1600);
+});
+b.focus();
+})();
+</script>
+</body>
+</html>
